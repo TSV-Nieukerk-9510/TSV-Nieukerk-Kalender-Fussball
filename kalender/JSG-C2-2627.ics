@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nSpielort: JSG Aldekerk / Nieukerk II\nBelag: Rasenplatz\nSpielseite: https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-asv-einigkeit-suechteln-c3/-/spiel/032QFD0I3C000000VS5489BTVSIO88SN\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
-LOCATION:JSG Aldekerk / Nieukerk II (Rasenplatz)
-DTSTART:20270220T150000Z
-SUMMARY:JSG Aldekerk /​ Nieukerk II vs ASV Einigkeit Süchteln C3
-UID:0241K94L5S000000VS548984VS0FQV4H-2027-02-20-15:00-JSG_Aldekerk_/​_Nieukerk_II-ASV_Einigkeit_Süchteln_C3
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-bv-union-05-krefeld/-/spiel/032T3HJAOC000000VS5489BTVV1E3JJR\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
+LOCATION:Kunstrasen
+DTSTART:20270116T140000Z
+SUMMARY:JSG Aldekerk /​ Nieukerk II vs BV Union 05 Krefeld
+UID:0241K94L5S000000VS548984VS0FQV4H-2027-01-16-14:00-JSG_Aldekerk_/​_Nieukerk_II-BV_Union_05_Krefeld
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisliga B\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/jsg-gw-vernum-rw-geldern-jsg-aldekerk-nieukerk-ii/-/spiel/031SBJJN2O000000VS5489BTVTPHHFPR\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
@@ -14,6 +14,20 @@ LOCATION:Kunstrasen
 DTSTART:20261205T141500Z
 SUMMARY:JSG GW Vernum /​ RW Geldern vs JSG Aldekerk /​ Nieukerk II
 UID:0241K94L5S000000VS548984VS0FQV4H-2026-12-05-14:15-JSG_GW_Vernum_/​_RW_Geldern-JSG_Aldekerk_/​_Nieukerk_II
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-fc-concordia-goch/-/spiel/032T3H1E98000000VS5489BTVV1E3JJR\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
+LOCATION:Kunstrasen
+DTSTART:20270213T130000Z
+SUMMARY:JSG Aldekerk /​ Nieukerk II vs FC Concordia Goch
+UID:0241K94L5S000000VS548984VS0FQV4H-2027-02-13-13:00-JSG_Aldekerk_/​_Nieukerk_II-FC_Concordia_Goch
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nSpielort: JSG Aldekerk / Nieukerk II\nBelag: Rasenplatz\nSpielseite: https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-asv-einigkeit-suechteln-c3/-/spiel/032QFD0I3C000000VS5489BTVSIO88SN\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
+LOCATION:JSG Aldekerk / Nieukerk II (Rasenplatz)
+DTSTART:20270220T150000Z
+SUMMARY:JSG Aldekerk /​ Nieukerk II vs ASV Einigkeit Süchteln C3
+UID:0241K94L5S000000VS548984VS0FQV4H-2027-02-20-15:00-JSG_Aldekerk_/​_Nieukerk_II-ASV_Einigkeit_Süchteln_C3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nSpielort: JSG Aldekerk / Nieukerk II\nBelag: Rasenplatz\nSpielseite: https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-jsg-kempen-toenisberg-c2/-/spiel/032PTRLKU4000000VS5489BTVSIO88SN\nMannschaftsseite: https://www.fussball.de/mannschaft/jsg-aldekerk-nieukerk-ii-fc-aldekerk-28-52-niederrhein/-/saison/2627/team-id/0241K94L5S000000VS548984VS0FQV4H
