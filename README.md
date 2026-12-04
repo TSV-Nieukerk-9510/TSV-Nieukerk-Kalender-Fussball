@@ -42,6 +42,24 @@ https://raw.githubusercontent.com/TSV-Nieukerk-9510/TSV-Nieukerk-Kalender-Fussba
 
 ---
 
+## B-Junioren - JSG Nieukerk / Aldekerk
+
+**Kalenderdatei:** `JSG-B1-2627.ics`
+
+📅 **Kalender abonnieren:**
+
+https://raw.githubusercontent.com/TSV-Nieukerk-9510/TSV-Nieukerk-Kalender-Fussball/main/kalender/JSG-B1-2627.ics
+
+⚽ **Mannschaftsseite:**
+
+https://www.fussball.de/mannschaft/jsg-nieukerk-aldekerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/032P6EHIBG000000VS5489BSVSAJ3GMO
+
+📱 **QR-Code:**
+
+https://raw.githubusercontent.com/TSV-Nieukerk-9510/TSV-Nieukerk-Kalender-Fussball/main/qr/JSG-B1-2627.png
+
+---
+
 ## C-Junioren - JSG Aldekerk / Nieukerk
 
 **Kalenderdatei:** `JSG-C1-2627.ics`
