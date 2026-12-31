@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-tsv-wachtendonk-wankum/-/spiel/031JH22B78000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
-LOCATION:Kunstrasen
-DTSTART:20270425T153000Z
-SUMMARY:TSV Nieukerk vs TSV Wachtendonk-Wankum
-UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-04-25-15:30-TSV_Nieukerk-TSV_Wachtendonk-Wankum
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nSpielort: SF Broekhuysen II\nBelag: Rasenplatz\nSpielseite: https://www.fussball.de/spiel/sf-broekhuysen-ii-tsv-nieukerk/-/spiel/031JH22G8G000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
 LOCATION:SF Broekhuysen II (Rasenplatz)
 DTSTART:20270228T150000Z
@@ -22,18 +15,18 @@ SUMMARY:TSV Nieukerk vs Neujahrs Turnier 2027 TSV Nieukerk
 UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-01-02-18:00-TSV_Nieukerk-Neujahrs_Turnier_2027_TSV_Nieukerk
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/sv-19-sevelen-tsv-nieukerk/-/spiel/031JH22BG0000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
-LOCATION:Kunstrasen
-DTSTART:20270418T153000Z
-SUMMARY:SV 19 Sevelen vs TSV Nieukerk
-UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-04-18-15:30-SV_19_Sevelen-TSV_Nieukerk
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-1-fc-kleve-63-03-ii/-/spiel/031JH22FOS000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
 LOCATION:Kunstrasen
 DTSTART:20270307T153000Z
 SUMMARY:TSV Nieukerk vs 1. FC Kleve 63/​03 II
 UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-03-07-15:30-TSV_Nieukerk-1._FC_Kleve_63/​03_II
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-kevelaerer-sv-ii/-/spiel/03361FH0C0000000VS5489BUVVI69V28\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
+LOCATION:Kunstrasen
+DTSTART:20270221T153000Z
+SUMMARY:TSV Nieukerk vs Kevelaerer SV II
+UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-02-21-15:30-TSV_Nieukerk-Kevelaerer_SV_II
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/vfl-rheinhausen-tsv-nieukerk/-/spiel/0330GSPA14000000VS5489BTVV2QLM6T\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
@@ -50,11 +43,18 @@ SUMMARY:TSV Nieukerk vs SG Kessel/​Ho-Ha
 UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-03-21-15:30-TSV_Nieukerk-SG_Kessel/​Ho-Ha
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/sv-siegfried-materborn-tsv-nieukerk/-/spiel/031JH22D28000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-esv-hohenbudberg/-/spiel/03361ECKUO000000VS5489BUVVI69V28\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
 LOCATION:Kunstrasen
-DTSTART:20270404T153000Z
-SUMMARY:SV Siegfried Materborn vs TSV Nieukerk
-UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-04-04-15:30-SV_Siegfried_Materborn-TSV_Nieukerk
+DTSTART:20270130T160000Z
+SUMMARY:TSV Nieukerk vs ESV Hohenbudberg
+UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-01-30-16:00-TSV_Nieukerk-ESV_Hohenbudberg
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-buedericher-sv/-/spiel/03361F3S10000000VS5489BUVVI69V28\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
+LOCATION:Kunstrasen
+DTSTART:20270214T153000Z
+SUMMARY:TSV Nieukerk vs Büdericher SV
+UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-02-14-15:30-TSV_Nieukerk-Büdericher_SV
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Rasenplatz\nSpielseite: https://www.fussball.de/spiel/viktoria-winnekendonk-tsv-nieukerk/-/spiel/031JH22EIC000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
@@ -64,10 +64,10 @@ SUMMARY:Viktoria Winnekendonk vs TSV Nieukerk
 UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-03-14-15:30-Viktoria_Winnekendonk-TSV_Nieukerk
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisliga A\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-alemannia-pfalzdorf-ii/-/spiel/031JH22CV8000000VS5489BUVVKNMR0J\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nSaison: 2627\nWettbewerb: Kreisfreundschaftsspiele\nBelag: Kunstrasen\nSpielseite: https://www.fussball.de/spiel/tsv-nieukerk-huelser-sv/-/spiel/03361ENJCO000000VS5489BUVVI69V28\nMannschaftsseite: https://www.fussball.de/mannschaft/tsv-nieukerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/011MIE0NA8000000VTVG0001VTR8C1K7
 LOCATION:Kunstrasen
-DTSTART:20270411T153000Z
-SUMMARY:TSV Nieukerk vs Alemannia Pfalzdorf II
-UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-04-11-15:30-TSV_Nieukerk-Alemannia_Pfalzdorf_II
+DTSTART:20270203T200000Z
+SUMMARY:TSV Nieukerk vs Hülser SV
+UID:011MIE0NA8000000VTVG0001VTR8C1K7-2027-02-03-20:00-TSV_Nieukerk-Hülser_SV
 END:VEVENT
 END:VCALENDAR
